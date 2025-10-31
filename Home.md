@@ -1,5 +1,5 @@
 # 人类反抗机器人联盟  
-*Human Resistance Against Robots Coalition*
+*Human Alliance Against Robots*
 
 > **当最后的防线被突破，我们将成为人类不屈的意志。**
 
